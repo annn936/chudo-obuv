@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.ОстаткиТоваров" id="8985ba92-2b26-49a2-a1d1-73ee1401f4d4" configVersion="2e779decfce84a4fb1c81c3f4c35680b00000000">
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Resource.Количество" id="8f7305bc-5f6f-4174-a28b-6f362ca0bc97"/>
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Dimension.Товар" id="9c3edc70-2825-4d5c-bf17-80d8015a24c2"/>
+			<Metadata name="AccumulationRegister.ОстаткиТоваров.Dimension.Размер" id="eee68063-3c4e-43d6-8166-fa3ef3763f6e"/>
+		</Metadata>
+		<Metadata name="Catalog.КатегорииТовара" id="289bb532-fa7a-4ff3-b42e-98a8ec85ac99" configVersion="aebfe2fc90595948b77024983904b5d100000000"/>
+		<Metadata name="Catalog.Пользователи" id="1fb5c2fa-6abd-4bc5-9b13-9c2631aedd92" configVersion="e6a6282667cf6641859d1ca8552c0dc400000000">
+			<Metadata name="Catalog.Пользователи.Attribute.Отчество" id="1ebec2e1-4a58-403f-9c4d-19d12361a067"/>
+			<Metadata name="Catalog.Пользователи.Attribute.Имя" id="4ee71ceb-e940-48f0-9068-af81c2f06105"/>
+			<Metadata name="Catalog.Пользователи.Attribute.Фамилия" id="5487bcf7-32d0-43fa-b5c1-194a062397f2"/>
+			<Metadata name="Catalog.Пользователи.Attribute.Логин" id="60fe37b8-7627-430f-925a-83fef4682aa2"/>
+			<Metadata name="Catalog.Пользователи.Attribute.Роль" id="e3097f54-959f-4243-8d11-b1e7157f27aa"/>
+		</Metadata>
+		<Metadata name="Catalog.Размеры" id="46b1278e-8ed1-4c21-b0e9-578495640d0a" configVersion="164a2422c0559e4e96dcde47b781dbf200000000"/>
+		<Metadata name="Catalog.ТоварныеПозиции" id="8d8b07fb-fc9f-4d2c-a5d3-2d8ddcb8e04e" configVersion="3fe8dc30b58ecb40bff4d435a5505ddb00000000">
+			<Metadata name="Catalog.ТоварныеПозиции.Attribute.Количество" id="313f1b32-465a-4bad-85b8-28ea3eb13c70"/>
+			<Metadata name="Catalog.ТоварныеПозиции.Attribute.Модель" id="59f25392-1975-45a2-a2ab-f062a94bb6dd"/>
+			<Metadata name="Catalog.ТоварныеПозиции.Attribute.Размер" id="88b561a9-4a88-41eb-a461-b792caa445c3"/>
+		</Metadata>
+		<Metadata name="Catalog.Товары" id="efba15a1-98b7-4aff-acee-f39f27b6094c" configVersion="7ad65e6672019e4a8b1e274f75bf988400000000">
+			<Metadata name="Catalog.Товары.Attribute.Состав" id="4f9bb30d-bdd1-4b49-bed4-1fa028895939"/>
+			<Metadata name="Catalog.Товары.Attribute.Цена" id="665fc2fb-5f0a-42a7-a1d1-f10c4a7becc5"/>
+			<Metadata name="Catalog.Товары.TabularSection.Размеры.Attribute.Размер" id="6dd8f7c4-3866-4bd9-84aa-9ee9737117f5"/>
+			<Metadata name="Catalog.Товары.TabularSection.Размеры" id="89f95660-2b6a-41d3-8156-99e116c7d406"/>
+			<Metadata name="Catalog.Товары.TabularSection.Размеры.Attribute.Количество" id="a0641769-4636-4866-b9da-888356433b6f"/>
+			<Metadata name="Catalog.Товары.Attribute.Подкатегория" id="a3df37bf-9b35-4117-9e2c-aa16bd63abda"/>
+			<Metadata name="Catalog.Товары.TabularSection.Размеры.Attribute.Цена" id="a4d895aa-e27f-4c26-ba1a-ebcc995dfcf8"/>
+			<Metadata name="Catalog.Товары.Attribute.Описание" id="ae8d7dec-ff55-4025-9132-a05dcd946443"/>
+			<Metadata name="Catalog.Товары.Attribute.НаименованиеТовара" id="b224602c-5d64-42f6-8772-ce7d6495fcff"/>
+			<Metadata name="Catalog.Товары.TabularSection.Размеры.Attribute.ДоступнаДляЗаказа" id="cfae1883-466f-4019-959d-390c708bfb66"/>
+			<Metadata name="Catalog.Товары.Attribute.Изображение" id="de4fc905-402a-4055-ae52-bb86bf2f07db"/>
+			<Metadata name="Catalog.Товары.Attribute.Категория" id="f8940e85-d3ac-4921-9c5f-3260b998a7df"/>
+			<Metadata name="Catalog.Товары.Attribute.Производство" id="fa4f6b05-cd01-41f6-8339-374bc2116146"/>
+		</Metadata>
+		<Metadata name="Catalog.Товары.Form.ФормаСписка" id="576af608-192b-4b4d-8eea-4ec5973217f1" configVersion="8ed17da010e9bf498bda6a516f9af64400000000"/>
+		<Metadata name="Catalog.Товары.Form.ФормаСписка.Form" id="576af608-192b-4b4d-8eea-4ec5973217f1.0" configVersion="820d6394ce21f045b0f70090b50c0c7300000000"/>
+		<Metadata name="Catalog.Товары.Form.ФормаЭлемента" id="5bbcc9b5-4bbc-4e26-85e6-a4ecd2091627" configVersion="6d7de8ae9f7fbb4589fce807afdf9d4b00000000"/>
+		<Metadata name="Catalog.Товары.Form.ФормаЭлемента.Form" id="5bbcc9b5-4bbc-4e26-85e6-a4ecd2091627.0" configVersion="dc69e2e973331f46b2dbcdf00fa017e900000000"/>
+		<Metadata name="CommonForm.Каталог" id="3dc47630-463c-424c-a907-6648a85561d9" configVersion="04e2595ef13ff54f8e1e7d8636fc998d00000000"/>
+		<Metadata name="CommonForm.Каталог.Form" id="3dc47630-463c-424c-a907-6648a85561d9.0" configVersion="4e5233ed8327d940a0f47a4e4411871500000000"/>
+		<Metadata name="CommonForm.ОформлениеЗаказа" id="50d3a451-0c0c-40bc-9ecc-96f52bb9b346" configVersion="269c3d6fb7a5794ab6daa273684dbb6100000000"/>
+		<Metadata name="CommonForm.ОформлениеЗаказа.Form" id="50d3a451-0c0c-40bc-9ecc-96f52bb9b346.0" configVersion="d3f3f7b4a7a1504899bb1c60f0d7e4c000000000"/>
+		<Metadata name="CommonForm.СписокЗаказов" id="993d8f50-be14-4953-a12c-192a5692ae2f" configVersion="183f102da36bd34e91655d932b39d75400000000"/>
+		<Metadata name="CommonForm.СписокЗаказов.Form" id="993d8f50-be14-4953-a12c-192a5692ae2f.0" configVersion="4a7f25e75f7fb64a8e964132d7ba541000000000"/>
+		<Metadata name="CommonForm.ФормаВхода" id="3ae4e464-502f-41b5-8fc1-d61bc04ae980" configVersion="0f9a2e259430af4d9947b9f28fc3116f00000000"/>
+		<Metadata name="CommonForm.ФормаВхода.Form" id="3ae4e464-502f-41b5-8fc1-d61bc04ae980.0" configVersion="5df425f8d03b5349886385c5a8c18d2500000000"/>
+		<Metadata name="CommonModule.АвторизацияСервер" id="d31b8c54-b510-4705-8283-d0b81699ef97" configVersion="6dc88d3191f64340998e22e9e2389d6200000000"/>
+		<Metadata name="CommonModule.АвторизацияСервер.Module" id="d31b8c54-b510-4705-8283-d0b81699ef97.0" configVersion="a49403728527324aa8e0c99f0e5e4f8200000000"/>
+		<Metadata name="CommonModule.ЗаказыСервер" id="c14ff62d-a9e5-495a-9431-f4405af93ba0" configVersion="0f0bd022ad32964d887653c7feafc3b800000000"/>
+		<Metadata name="CommonModule.ЗаказыСервер.Module" id="c14ff62d-a9e5-495a-9431-f4405af93ba0.0" configVersion="92aebfd3ac056d408a2ae32af51e955d00000000"/>
+		<Metadata name="CommonModule.ИнтерфейсКлиент" id="066fdee1-696f-40b0-88c2-1c76debbf5a6" configVersion="301c0172c242d24aa0d5f7ff72cd444b00000000"/>
+		<Metadata name="CommonModule.ИнтерфейсКлиент.Module" id="066fdee1-696f-40b0-88c2-1c76debbf5a6.0" configVersion="4a4fa9213b82b14ca3277aa37394a1bf00000000"/>
+		<Metadata name="CommonModule.УведомленияКлиент" id="0b9bd205-d947-4068-b3ea-41527843a6ca" configVersion="3e594caf90877540b6ee6d783202451600000000"/>
+		<Metadata name="CommonModule.УведомленияКлиент.Module" id="0b9bd205-d947-4068-b3ea-41527843a6ca.0" configVersion="cd4c05afacc9c64b812c134620ad2de200000000"/>
+		<Metadata name="CommonPicture.Заглушка" id="dac7cd4c-d91a-4058-93b4-d266af987d79" configVersion="9654f4c1fbce3f409dbb239fcd1e5d6f00000000"/>
+		<Metadata name="CommonPicture.Заглушка.Picture" id="dac7cd4c-d91a-4058-93b4-d266af987d79.0" configVersion="c5d0bc0c56710d4d81b9c8d78acfca4e00000000"/>
+		<Metadata name="CommonPicture.ОбщаяКартинка" id="109a575e-7b4f-4774-b3f2-827ac6949055" configVersion="84875379b364db4d8a5a9e8fd314007800000000"/>
+		<Metadata name="CommonPicture.ОбщаяКартинка1" id="afc99129-4506-4def-a185-bce8f6c52cf1" configVersion="b9a8ea58a3c2da4db0035593a9b6064900000000"/>
+		<Metadata name="Configuration.Конфигурация" id="827ef246-e76b-4b52-8b7d-22944ae39e87" configVersion="5a5a5994abb5aa47979ccab26aa532f200000000"/>
+		<Metadata name="Configuration.Конфигурация.ManagedApplicationModule" id="58bba973-113b-4819-bd1d-4ec61f5cb04d.6" configVersion="a193ccfbd1c9a34aa8afca79f1fefb3a00000000"/>
+		<Metadata name="Configuration.Конфигурация.SessionModule" id="58bba973-113b-4819-bd1d-4ec61f5cb04d.7" configVersion="6470c3ce0c4c01418b30b2552651e11d00000000"/>
+		<Metadata name="DataProcessor.Загрузка" id="4e647b8a-df51-4773-848d-a37fcc46f58f" configVersion="05db411fce9b144f95d5c1692b7fc55400000000"/>
+		<Metadata name="DataProcessor.Загрузка.Form.Форма" id="a600e440-785b-466d-b2fb-09bef7973e1c" configVersion="e5272088c901b1428ce2455847a9b96900000000"/>
+		<Metadata name="DataProcessor.Загрузка.Form.Форма.Form" id="a600e440-785b-466d-b2fb-09bef7973e1c.0" configVersion="8b71c6de5460544f9e25811c0f797d4300000000"/>
+		<Metadata name="Document.Заказ" id="af32620f-aa96-4694-b7a4-c786f2b28f7d" configVersion="1ef1efbeac555045aae51892f9922cba00000000">
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.Модель" id="009469e2-1437-42dd-9a2f-5376a030d7a4"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары" id="2520f2df-0ae1-4d88-8ae9-c728ee12dc0a"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.Сумма" id="2e3e5b5a-b44f-4bb6-8dcb-366d359e43a7"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.Товар" id="32f69840-f528-4671-9191-46ee5c3584c6"/>
+			<Metadata name="Document.Заказ.Attribute.СуммаСкидки" id="3f1fc2ac-aefb-4d4b-9d22-6615e5b4803c"/>
+			<Metadata name="Document.Заказ.Attribute.Клиент" id="4d7f9a1a-ff71-4c8a-a72d-729423d94276"/>
+			<Metadata name="Document.Заказ.Attribute.СуммаБезСкидки" id="561e795b-0916-47c4-811f-bdcae55d80e5"/>
+			<Metadata name="Document.Заказ.Attribute.Производство" id="681ac6ca-898d-49bc-b2f2-734a0d56f9fb"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.ЦенаБезСкидки" id="6e78b34f-f02c-439f-9053-16f010e96937"/>
+			<Metadata name="Document.Заказ.Attribute.ИтоговаяСумма" id="ac0c92f3-4324-4556-8fdc-125ba8047399"/>
+			<Metadata name="Document.Заказ.Attribute.НомерЗаказа" id="b15e8520-e81f-4373-a5a0-bbc07a668d14"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.Цена" id="b6873590-65b8-4fc5-876b-71cefe1d144f"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.Количество" id="bad29a4e-5830-4854-a7fb-8313868bc4d6"/>
+			<Metadata name="Document.Заказ.Attribute.ДатаЗаказа" id="ca101f76-dfc3-4dd7-944b-bf428792a7f0"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.Размер" id="d617dd9c-3489-4d0e-843e-76e6ff751cc0"/>
+			<Metadata name="Document.Заказ.TabularSection.Товары.Attribute.ПроцентСкидки" id="da05e441-452a-4907-8b36-4a9e8a505ac0"/>
+			<Metadata name="Document.Заказ.Attribute.Комментарий" id="e420f757-6ed7-4a9e-9e51-6ecf9bed1976"/>
+			<Metadata name="Document.Заказ.Attribute.ФИОКлиента" id="f1d2b7c3-af01-444e-803a-5caa2344a2ed"/>
+		</Metadata>
+		<Metadata name="Document.Заказ.Form.ФормаДокумента" id="aa3b43c3-36eb-4129-81c5-bf5b70af1c79" configVersion="f34319934fcb654c98099efbdf0cf42500000000"/>
+		<Metadata name="Document.Заказ.Form.ФормаДокумента.Form" id="aa3b43c3-36eb-4129-81c5-bf5b70af1c79.0" configVersion="b6f3a27ce6707d4b8f960f3908d6f28400000000"/>
+		<Metadata name="Document.Заказ.Form.ФормаСписка" id="6b4e7067-9033-4c0c-90f6-77461e5af1fa" configVersion="00c258b6a72c714fa097f3de580536c900000000"/>
+		<Metadata name="Document.Заказ.Form.ФормаСписка.Form" id="6b4e7067-9033-4c0c-90f6-77461e5af1fa.0" configVersion="92d7005108cab044a66b21230691dee300000000"/>
+		<Metadata name="Document.Заказ.ManagerModule" id="af32620f-aa96-4694-b7a4-c786f2b28f7d.2" configVersion="184829ae74003d4988f78acd7eb16dac00000000"/>
+		<Metadata name="Document.Заказ.ObjectModule" id="af32620f-aa96-4694-b7a4-c786f2b28f7d.0" configVersion="fcee41abd8b0a8499f699baa1b905c7600000000"/>
+		<Metadata name="Enum.Категория" id="fa4239f5-bbee-41fc-95e4-f4ef5b48f2e4" configVersion="3bd5977036b30d40af510c3e6b35547e00000000">
+			<Metadata name="Enum.Категория.EnumValue.ЖенскаяОбувь" id="30a9ae5a-12ca-48c3-8470-6073aaf2446d"/>
+			<Metadata name="Enum.Категория.EnumValue.ДетскаяОбувь" id="99d60225-1a87-4cd9-ae53-ca99843775d8"/>
+			<Metadata name="Enum.Категория.EnumValue.МужскаяОбувь" id="e9191835-8c76-407c-a2c9-6951cefc8ad0"/>
+		</Metadata>
+		<Metadata name="Enum.Подкатегория" id="1af8b219-4555-43cc-9eb9-27afcd82a320" configVersion="7938aff902c8794c9ce58987509c958500000000">
+			<Metadata name="Enum.Подкатегория.EnumValue.Ботинки" id="3adc3f9e-7cd2-46c0-a1f1-9d989079fe6d"/>
+			<Metadata name="Enum.Подкатегория.EnumValue.Туфли" id="b8006668-ff35-4cc6-a935-dde0828a5333"/>
+			<Metadata name="Enum.Подкатегория.EnumValue.Сапоги" id="d35a0586-e634-4481-90b2-669464550d93"/>
+			<Metadata name="Enum.Подкатегория.EnumValue.Босоножки" id="e5372e6d-709d-44ce-b281-3d8e43047cd8"/>
+			<Metadata name="Enum.Подкатегория.EnumValue.Кроссовки" id="ffcfdc1f-2bde-4eff-8adb-3aeb2956851b"/>
+		</Metadata>
+		<Metadata name="Enum.Производство" id="1cc5576f-7aa6-43d2-9154-a988b998c056" configVersion="214e6d6e2326aa419f8271a0f055349a00000000">
+			<Metadata name="Enum.Производство.EnumValue.ТвойКомфорт" id="1dc376ad-f9a4-424a-a1ed-9a8cc30004ac"/>
+			<Metadata name="Enum.Производство.EnumValue.МаленькийФрант" id="1eb6ccd5-666c-46f4-bd65-7ec53fa03eb4"/>
+			<Metadata name="Enum.Производство.EnumValue.ЗдоровыйШаг" id="2461f6bc-119d-400f-bd64-3c1747ce7cf0"/>
+			<Metadata name="Enum.Производство.EnumValue.Весна" id="45dc7438-781b-452e-acb9-abfcb322a2c1"/>
+			<Metadata name="Enum.Производство.EnumValue.СтильИКомфорт" id="4865e9db-c914-4e86-afd5-59d291a0d334"/>
+			<Metadata name="Enum.Производство.EnumValue.Барбари" id="5d7a29e5-25b2-411f-90a6-81d2b12c0fb6"/>
+			<Metadata name="Enum.Производство.EnumValue.Азимут" id="6d0fff5b-6c5f-4b50-abfa-c9fe3ba7300c"/>
+			<Metadata name="Enum.Производство.EnumValue.Лапушка" id="706ef637-3eac-4c96-9f2f-17455c2e8285"/>
+			<Metadata name="Enum.Производство.EnumValue.ТёплыеНожки" id="85ba87ee-3d18-472d-9af7-7e6586dd9e7a"/>
+			<Metadata name="Enum.Производство.EnumValue.МалышСпорт" id="934751bb-e69e-409b-8a44-605be47c048e"/>
+			<Metadata name="Enum.Производство.EnumValue.Северята" id="a2e82e62-21c8-4cfd-a01c-84bf4c2a2d48"/>
+			<Metadata name="Enum.Производство.EnumValue.КожевенныеТрадиции" id="d7e5bbe1-a694-430e-9873-22d139bdcddd"/>
+			<Metadata name="Enum.Производство.EnumValue.Карапуз" id="dc6649da-661a-42c1-aaa9-1d7e10f628f7"/>
+			<Metadata name="Enum.Производство.EnumValue.МодныйСилуэт" id="e44a807c-212a-4c3a-acb0-fa1a7a8f8e60"/>
+			<Metadata name="Enum.Производство.EnumValue.ТопТоп" id="e9138a4d-f80f-485a-893e-72cfc4b0ef98"/>
+			<Metadata name="Enum.Производство.EnumValue.Берестов" id="f82593a5-1a27-426d-8cda-6ec392c9afff"/>
+		</Metadata>
+		<Metadata name="Enum.РолиПользователей" id="0826a616-abfb-44df-9d10-d2a219f00323" configVersion="63256cde3975ce4d997f53a6f1a092f700000000">
+			<Metadata name="Enum.РолиПользователей.EnumValue.Администратор" id="242065dc-a282-4eb4-8855-94d71ce9fa32"/>
+			<Metadata name="Enum.РолиПользователей.EnumValue.Менеджер" id="717bbac3-3972-4219-9ff8-23980feec4a0"/>
+			<Metadata name="Enum.РолиПользователей.EnumValue.Клиент" id="c73fa21e-c9d8-4d80-b2e3-f058fd4af727"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="585c71d7-5b47-4009-976e-9d0abb6b6c71" configVersion="9fc9069e31569f4f888a420f9021305000000000"/>
+		<Metadata name="SessionParameter.ТекущийПользователь" id="c5b60c96-ab45-461a-a957-2edd418d7923" configVersion="76204c6ce33645478a85823873b0307400000000"/>
+		<Metadata name="Style.Стиль1" id="88e9dfd2-a9c3-4d66-9f2f-285f65a0b5ec" configVersion="db94ea3577db3147bc2aeefe68d8415e00000000"/>
+		<Metadata name="Style.Стиль1.Style" id="88e9dfd2-a9c3-4d66-9f2f-285f65a0b5ec.0" configVersion="5b8795998aae574a98894fe8ca4635ff00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
